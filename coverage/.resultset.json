@@ -1,80 +1,14 @@
 {
   "RSpec": {
     "coverage": {
-      "/Users/kinsey/Desktop/tom-kane-art-website/spec/features/buy_painting_pages_spec.rb": [
+      "/app/spec/controllers/charges_controller_spec.rb": [
         1,
         null,
         1,
-        null,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        null,
-        null,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        null,
-        null,
-        1,
-        null,
-        null,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        null,
-        null,
-        0,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/rails_helper.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/spec/rails_helper.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/spec/rails_helper.rb": [
         null,
         1,
         1,
@@ -107,6 +41,19 @@
         1,
         null,
         1,
+        1,
+        61,
+        null,
+        null,
+        1,
+        61,
+        61,
+        null,
+        null,
+        1,
+        61,
+        null,
+        null,
         null,
         1,
         null,
@@ -148,22 +95,14 @@
         1,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/environment.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/environment.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/environment.rb": [
         null,
         1,
         null,
         null,
         1
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/application.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/application.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/application.rb": [
         1,
         null,
         null,
@@ -183,25 +122,20 @@
         1,
         null,
         null,
+        1,
         null,
         null,
+        null,
+        1,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/boot.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/boot.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/boot.rb": [
         1,
         null,
         1
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/spring.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/spring.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/spring.rb": [
         null,
         null,
         null,
@@ -209,11 +143,7 @@
         null,
         5
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/environments/test.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/environments/test.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/environments/test.rb": [
         1,
         null,
         null,
@@ -257,11 +187,7 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/application_controller_renderer.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/application_controller_renderer.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/application_controller_renderer.rb": [
         null,
         null,
         null,
@@ -269,11 +195,7 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/assets.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/assets.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/assets.rb": [
         null,
         null,
         null,
@@ -289,11 +211,7 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/backtrace_silencers.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/backtrace_silencers.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/backtrace_silencers.rb": [
         null,
         null,
         null,
@@ -302,22 +220,14 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/cookies_serializer.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/cookies_serializer.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/cookies_serializer.rb": [
         null,
         null,
         null,
         null,
         1
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/devise.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/devise.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/devise.rb": [
         null,
         null,
         1,
@@ -597,21 +507,13 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/filter_parameter_logging.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/filter_parameter_logging.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/filter_parameter_logging.rb": [
         null,
         null,
         null,
         1
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/inflections.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/inflections.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/inflections.rb": [
         null,
         null,
         null,
@@ -629,26 +531,18 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/mailgun.rb": [
+      "/app/config/initializers/mailgun.rb": [
         1,
         1,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/mime_types.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/mime_types.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/mime_types.rb": [
         null,
         null,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/stripe.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/stripe.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/stripe.rb": [
         1,
         null,
         null,
@@ -656,11 +550,7 @@
         null,
         1
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/initializers/wrap_parameters.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/initializers/wrap_parameters.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/initializers/wrap_parameters.rb": [
         null,
         null,
         null,
@@ -676,17 +566,14 @@
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/config/routes.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/config/routes.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/config/routes.rb": [
         1,
         null,
         1,
         null,
         1,
         null,
+        1,
         1,
         1,
         1,
@@ -705,269 +592,103 @@
         null,
         1,
         1,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/admin.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/admin.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        null,
-        null,
-        1,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/application_record.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/application_record.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/application_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/application_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        1,
-        1,
-        null,
-        1,
-        71,
-        50,
-        null,
-        21,
-        null,
-        null,
-        null,
-        1,
-        0,
-        null,
         null,
         1,
         0,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/application_helper.rb": [
+      "/app/app/models/admin.rb": [
         1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/about_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/charges_helper.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/application_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/about_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/charges_helper.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        0,
         null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/contact_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/details_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/home_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/paintings_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/helpers/privacy_policy_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/channels/application_cable/channel.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/contact_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/details_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/home_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/paintings_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/helpers/privacy_policy_helper.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/channels/application_cable/channel.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
+        null,
         1,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/channels/application_cable/connection.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/channels/application_cable/connection.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/app/models/application_record.rb": [
         1,
         1,
-        null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/about_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/about_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/app/controllers/application_controller.rb": [
         1,
-        1,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/admins_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/admins_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        0,
-        null,
-        null,
-        1,
-        0,
-        null,
-        null,
-        1,
-        0,
-        null,
-        null,
-        1,
-        0,
-        0,
-        0,
-        0,
-        null,
-        0,
-        null,
-        null,
-        null,
-        1,
-        0,
-        0,
-        0,
-        null,
-        null,
-        1,
-        null,
-        1,
-        0,
-        null,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/carts_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/carts_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        null,
-        1,
-        3,
-        3,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/charges_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/charges_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
         1,
         1,
         1,
         null,
         1,
-        3,
-        3,
+        300,
+        108,
         null,
-        null,
-        1,
-        3,
-        3,
-        3,
-        2,
-        null,
-        1,
+        192,
         null,
         null,
         null,
-        1,
-        2,
-        2,
-        2,
-        null,
-        null,
-        1,
-        1,
-        null,
-        null,
-        null,
-        null,
-        0,
-        null,
-        null,
-        null,
-        null,
-        null,
-        0,
-        null,
-        null,
-        0,
-        0,
-        null,
-        null,
-        1,
-        0,
-        0,
-        0,
-        null,
-        null,
-        1,
         1,
         9,
         null,
         null,
+        1,
+        0,
+        null,
+        null
+      ],
+      "/app/app/helpers/application_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/helpers/about_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/helpers/charges_helper.rb": [
+        1,
+        1,
+        1,
+        null,
+        null
+      ],
+      "/app/app/helpers/contact_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/helpers/details_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/helpers/home_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/helpers/paintings_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/helpers/privacy_policy_helper.rb": [
+        1,
+        null
+      ],
+      "/app/app/channels/application_cable/channel.rb": [
+        1,
+        1,
+        null,
+        null
+      ],
+      "/app/app/channels/application_cable/connection.rb": [
+        1,
+        1,
+        null,
+        null
+      ],
+      "/app/app/controllers/about_controller.rb": [
+        1,
+        1,
+        null,
+        null
+      ],
+      "/app/app/controllers/admins_controller.rb": [
+        1,
         1,
         9,
         null,
@@ -976,126 +697,73 @@
         3,
         null,
         null,
+        1,
+        2,
+        null,
+        null,
+        1,
+        2,
+        2,
+        1,
+        1,
+        null,
+        1,
         null,
         null,
         null,
+        1,
+        1,
+        1,
+        1,
         null,
         null,
+        1,
         null,
-        null,
-        null,
-        null,
+        1,
+        2,
         null,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/contact_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/contact_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/app/controllers/carts_controller.rb": [
         1,
+        null,
         1,
+        7,
+        7,
+        7,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/details_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/details_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/app/controllers/charges_controller.rb": [
         1,
         1,
-        3,
-        3,
-        3,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/home_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/home_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        3,
-        3,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/messages_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/messages_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        3,
-        null,
-        null,
-        1,
-        0,
-        null,
-        0,
-        0,
-        0,
-        null,
-        0,
-        null,
-        null,
-        null,
-        null,
-        1,
-        null,
-        1,
-        0,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/order_items_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/order_items_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
         1,
         null,
         1,
         3,
         3,
+        null,
+        null,
+        1,
         3,
         3,
         3,
+        2,
         null,
-        null,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        null,
-        null,
-        1,
-        null,
-        1,
-        3,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/paintings_controller.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/paintings_controller.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
         1,
         null,
         null,
         null,
         1,
-        0,
+        2,
+        2,
+        2,
+        2,
+        null,
+        null,
+        1,
+        1,
         null,
         null,
         null,
@@ -1104,195 +772,64 @@
         null,
         null,
         null,
-        1,
-        0,
         null,
         null,
         null,
         1,
-        null,
-        null,
+        1,
+        1,
+        1,
         null,
         null,
         1,
-        0,
         null,
-        0,
-        0,
-        0,
-        0,
+        1,
+        null,
         null,
         0,
         0,
         null,
         null,
-        null,
-        null,
-        null,
-        null,
-        1,
-        0,
-        0,
-        0,
-        0,
-        null,
-        0,
-        0,
-        null,
-        null,
-        null,
-        null,
-        1,
-        0,
-        0,
-        0,
-        0,
-        null,
-        null,
-        null,
-        1,
-        null,
-        1,
-        0,
-        null,
-        null,
-        null,
-        1,
-        0,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/controllers/privacy_policy_controller.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/jobs/application_job.rb": [
-        1,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/mailers/application_mailer.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/controllers/privacy_policy_controller.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/jobs/application_job.rb": [
-        1,
-        null
-      ],
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/mailers/application_mailer.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        1,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/mailers/message_mailer.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/mailers/message_mailer.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        1,
-        0,
-        0,
-        null,
-        null,
-        null,
-        0,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/charge.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/charge.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        null,
-        1,
-        null,
-        1,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        1,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/concerns/stripe_tool.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/concerns/stripe_tool.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        0,
-        null,
-        null,
-        null,
-        null,
-        null,
-        1,
-        0,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/message.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/message.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
         1,
         1,
         1,
         1,
-        null
-      ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/order.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/order.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        1,
         null,
+        null,
+        1,
+        1,
+        11,
+        null,
+        null,
+        1,
+        12,
+        12,
+        12,
+        12,
+        null,
+        12,
+        null,
+        null,
+        1,
+        11,
         null,
         null,
         1,
         1,
         null,
         null,
-        1,
-        24,
         null,
         null,
-        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         null,
@@ -1306,35 +843,200 @@
         3,
         null,
         null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "/app/app/controllers/contact_controller.rb": [
         1,
-        3,
-        3,
+        1,
+        null,
+        null
+      ],
+      "/app/app/controllers/default_configurations_controller.rb": [
+        1,
+        1,
+        null,
+        1,
         0,
         null,
+        null,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        0,
+        null,
+        null,
+        null,
+        1,
+        null,
+        1,
+        0,
+        null,
+        null
+      ],
+      "/app/app/controllers/details_controller.rb": [
+        1,
+        1,
+        7,
+        7,
+        7,
+        null,
+        null
+      ],
+      "/app/app/controllers/home_controller.rb": [
+        1,
+        1,
+        16,
+        16,
+        null,
+        null,
+        1,
+        0,
+        null,
+        null
+      ],
+      "/app/app/controllers/messages_controller.rb": [
+        1,
+        1,
         3,
         null,
+        null,
+        1,
+        0,
+        null,
+        0,
+        0,
+        0,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        1,
+        0,
+        null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/order_item.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/order_item.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+      "/app/app/controllers/order_items_controller.rb": [
+        1,
+        null,
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        1,
+        null,
+        1,
+        6,
+        null,
+        null
+      ],
+      "/app/app/controllers/paintings_controller.rb": [
+        1,
+        1,
+        1,
+        null,
+        1,
+        11,
+        11,
+        null,
+        null,
+        1,
+        null,
+        null,
+        1,
+        2,
+        null,
+        null,
+        1,
+        null,
+        null,
+        1,
+        2,
+        null,
+        2,
+        2,
+        2,
+        1,
+        null,
+        2,
+        1,
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        2,
+        2,
+        1,
+        null,
+        2,
+        1,
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        2,
+        1,
+        null,
+        null,
+        null,
+        1,
+        1,
+        10,
+        null,
+        null,
+        1,
+        4,
+        null,
+        null
+      ],
+      "/app/app/controllers/privacy_policy_controller.rb": [
+        1,
+        null
+      ],
+      "/app/app/jobs/application_job.rb": [
+        1,
+        null
+      ],
+      "/app/app/mailers/application_mailer.rb": [
         1,
         1,
         1,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/app/models/painting.rb": [
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/app/models/painting.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        1,
-        1,
-        1,
-        1,
-        null,
+      "/app/app/mailers/message_mailer.rb": [
         1,
         null,
         null,
@@ -1342,12 +1044,152 @@
         null,
         null,
         null,
+        1,
+        0,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null
+      ],
+      "/app/app/models/charge.rb": [
+        1,
+        1,
+        null,
+        1,
+        null,
+        1,
         null,
         null,
         null,
         null,
         null,
-<<<<<<< HEAD
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "/app/app/models/concerns/stripe_tool.rb": [
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "/app/app/models/default_configuration.rb": [
+        1,
+        1,
+        null,
+        null,
+        null
+      ],
+      "/app/app/models/message.rb": [
+        1,
+        1,
+        1,
+        1,
+        null
+      ],
+      "/app/app/models/order.rb": [
+        1,
+        1,
+        1,
+        null,
+        1,
+        1,
+        null,
+        1,
+        35,
+        18,
+        null,
+        null,
+        1,
+        null,
+        1,
+        7,
+        null,
+        null,
+        1,
+        7,
+        7,
+        0,
+        null,
+        7,
+        null,
+        null
+      ],
+      "/app/app/models/order_item.rb": [
+        1,
+        1,
+        1,
+        null
+      ],
+      "/app/app/models/painting.rb": [
+        1,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         1,
@@ -1359,51 +1201,22 @@
         1,
         1,
         22,
-        21,
+        22,
         null,
-        21,
-        21,
-        21,
-        null,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/factories.rb": [
-        1,
-        1,
-=======
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
-        null,
-        null,
-        1,
-        null,
-        1,
-        3,
-        null,
-        null,
-        1,
-        1,
-        3,
-        3,
-        null,
-        3,
-        3,
-        3,
+        22,
+        22,
+        22,
         null,
         null
       ],
-<<<<<<< HEAD
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/about_pages_spec.rb": [
-        1,
-        null,
-        1,
-        null,
-        1,
-        1,
+      "/app/spec/factories.rb": [
         1,
         1,
         null,
         null,
         1,
+        null,
+        null,
         1,
         1,
         1,
@@ -1416,35 +1229,32 @@
         null,
         null,
         1,
+        18,
         1,
         1,
         1,
         1,
-        null,
-        null,
         1,
         1,
         1,
-=======
-      "/Users/kinsey/Desktop/tom-kane-art-website/spec/factories.rb": [
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+        1,
         1,
         1,
         null,
         null,
-        1,
-        1,
-        1,
-<<<<<<< HEAD
-        1,
-        1,
+        null,
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/add_painting_pages_spec.rb": [
+      "/app/spec/features/about_pages_spec.rb": [
         1,
-=======
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+        null,
+        1,
+        null,
+        1,
+        1,
+        1,
+        1,
         null,
         null,
         1,
@@ -1453,34 +1263,6 @@
         1,
         null,
         null,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        null,
-<<<<<<< HEAD
-        1,
-        1,
-        null,
-        null,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
         1,
         1,
         1,
@@ -1501,28 +1283,6 @@
         1,
         null,
         null,
-        1,
-        1,
-        1,
-        1,
-        null,
-        null
-      ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/add_to_cart_pages_spec.rb": [
-        1,
-        null,
-        1,
-        null,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        null,
-        null,
-        1,
-        1,
         1,
         1,
         1,
@@ -1531,7 +1291,104 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/admins_spec.rb": [
+      "/app/spec/features/add_painting_pages_spec.rb": [
+        1,
+        null,
+        1,
+        null,
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        null,
+        null,
+        1,
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null
+      ],
+      "/app/spec/features/add_to_cart_pages_spec.rb": [
+        1,
+        null,
+        1,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null
+      ],
+      "/app/spec/features/admins_spec.rb": [
         1,
         null,
         1,
@@ -1577,7 +1434,7 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/buy_painting_pages_spec.rb": [
+      "/app/spec/features/buy_painting_pages_spec.rb": [
         1,
         null,
         1,
@@ -1597,7 +1454,6 @@
         1,
         1,
         1,
-        null,
         1,
         null,
         null,
@@ -1637,19 +1493,20 @@
         1,
         1,
         1,
-        0,
-        0,
-        0,
-        0,
+        1,
+        1,
+        1,
+        1,
         null,
-        0,
+        null,
+        1,
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/contact_pages_spec.rb": [
+      "/app/spec/features/contact_pages_spec.rb": [
         1
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/gallery_pages_spec.rb": [
+      "/app/spec/features/gallery_pages_spec.rb": [
         1,
         null,
         1,
@@ -1700,7 +1557,7 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/not_privileged_spec.rb": [
+      "/app/spec/features/not_privileged_spec.rb": [
         1,
         null,
         1,
@@ -1731,7 +1588,24 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/orders_spec.rb": [
+      "/app/spec/features/orders_features_spec.rb": [
+        1,
+        null,
+        1,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null
+      ],
+      "/app/spec/features/orders_spec.rb": [
         1,
         null,
         null,
@@ -1748,7 +1622,7 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/features/privacy_policy_pages_spec.rb": [
+      "/app/spec/features/privacy_policy_pages_spec.rb": [
         1,
         null,
         1,
@@ -1793,7 +1667,7 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/helpers/charges_helper_spec.rb": [
+      "/app/spec/helpers/charges_helper_spec.rb": [
         1,
         null,
         null,
@@ -1810,7 +1684,7 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/models/charge_spec.rb": [
+      "/app/spec/models/charge_spec.rb": [
         1,
         null,
         1,
@@ -1829,7 +1703,14 @@
         null,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/models/order_spec.rb": [
+      "/app/spec/models/configuration_spec.rb": [
+        1,
+        null,
+        1,
+        1,
+        null
+      ],
+      "/app/spec/models/order_spec.rb": [
         1,
         null,
         1,
@@ -1842,7 +1723,7 @@
         2,
         null
       ],
-      "/Users/asiakane/Desktop/tom-kane-art-website/spec/models/painting_spec.rb": [
+      "/app/spec/models/painting_spec.rb": [
         1,
         null,
         1,
@@ -1923,18 +1804,12 @@
         1,
         1,
         null,
-=======
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
         null,
         null,
         null,
         null
       ]
     },
-<<<<<<< HEAD
-    "timestamp": 1502137016
-=======
-    "timestamp": 1501890292
->>>>>>> 50e1e350e67c129bb9501b61d896ff3153276355
+    "timestamp": 1796812713
   }
 }

@@ -25,8 +25,8 @@ describe "the paintings pages" do
     fill_in "Dimensions", with: '5 x 5'
     fill_in "Medium", with: 'Banana'
     fill_in "Support", with: 'Super'
-    select "No", :from => "painting[framed]"
-    select "Landscape", from: "painting[style]"
+    select "false", from: "painting[framed]"
+    select "landscape", from: "painting[style]"
     select "available", from: "painting[status]"
     fill_in "Price", with: 555
     #add paperclip thingy here??
@@ -42,8 +42,8 @@ describe "the paintings pages" do
     fill_in "Dimensions", with: '5 x 5'
     fill_in "Medium", with: 'Banana'
     fill_in "Support", with: 'Super'
-    select "No", :from => "painting[framed]"
-    select "Landscape", from: "painting[style]"
+    select "false", from: "painting[framed]"
+    select "landscape", from: "painting[style]"
     select "available", from: "painting[status]"
     fill_in "Price", with: 555
     click_button "Create Painting"

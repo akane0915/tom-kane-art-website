@@ -17,7 +17,7 @@ FactoryGirl.define do
   end
 
   factory :painting do
-    title 'Cherry Blossoms With Wind'
+    sequence(:title) { |n| "Cherry Blossoms #{n}" }
     description 'Frame Optional'
     year '2017'
     dimensions '11 x 14 inches'
