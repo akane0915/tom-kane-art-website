@@ -25,7 +25,7 @@ describe Painting do
         support: "wood",
         price: 666.66,
         style: "square",
-        status: "for sale",
+        status: "available",
       )
     }
     let(:painting2) {
@@ -36,7 +36,7 @@ describe Painting do
         support: "canvas",
         price: 5500,
         style: "portrait",
-        status: "for sale",
+        status: "available",
       )
     }
     let(:painting3) {
@@ -47,7 +47,7 @@ describe Painting do
         support: "canvas",
         price: 5500,
         style: "portrait",
-        status: "for sale",
+        status: "available",
       )
     }
     let(:painting4) {
@@ -58,7 +58,7 @@ describe Painting do
         support: "canvas",
         price: 5500,
         style: "portrait",
-        status: "for sale",
+        status: "available",
       )
     }
 

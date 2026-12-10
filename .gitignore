@@ -20,3 +20,15 @@
 
 # Ignore environment variables
 .env
+
+# SimpleCov test coverage
+/coverage
+
+# Paperclip uploaded assets & local env variants
+/public/system
+.env.*
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/

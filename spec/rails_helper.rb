@@ -30,6 +30,19 @@ require 'factory_girl'
 ActiveRecord::Migration.maintain_test_schema!
 
 RSpec.configure do |config|
+  config.before(:each) do
+    allow(MessageMailer).to receive(:contact).and_return(double("MailDelivery", deliver_now: true, deliver_later: true))
+  end
+
+  config.before(:each) do
+    allow(Stripe::Customer).to receive(:create).and_return(double("StripeCustomer", id: "cus_test_123"))
+    allow(Stripe::Charge).to receive(:create).and_return(double("StripeCharge", id: "ch_test_123"))
+  end
+
+  config.before(:each) do
+    DefaultConfiguration.first_or_create!(shipping_fee: 0)
+  end
+
   # Remove this line if you're not using ActiveRecord or ActiveRecord fixtures
   config.fixture_path = "#{::Rails.root}/spec/fixtures"
 

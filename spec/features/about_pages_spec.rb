@@ -31,7 +31,7 @@ describe 'navigation from the About page' do
     visit about_index_path
     find('#toggle').click
     click_link("Contact")
-    expect(page).to have_content "contact Tom"
+    expect(page).to have_content "Contact Tom"
   end
 
   it "navigates back to the gallery page" do

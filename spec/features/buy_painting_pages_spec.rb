@@ -62,6 +62,6 @@ describe 'buy painting' do
     click_button 'Place Your Order'
     # binding.pry
     # save_and_open_page
-    expect(page).to have_content "Thank you!"
+    expect(page).to have_content "Thank you for your order!"
   end
 end
